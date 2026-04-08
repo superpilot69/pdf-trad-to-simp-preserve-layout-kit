@@ -1,5 +1,7 @@
 # PDF Traditional-to-Simplified Chinese Layout-Preserve Kit
 
+[中文说明](README.zh-CN.md)
+
 This repository packages a real-world PDF conversion workflow for turning a traditional Chinese PDF into simplified Chinese while preserving page size, images, selectable text, and overall layout as much as possible.
 
 ## Included Files
